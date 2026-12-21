@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+  <meta name="theme-color" content="#0b0f1a">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <title>Tetris</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main id="game">
+    <div id="play">
+      <aside class="panel" id="left">
+        <div class="label">HOLD</div>
+        <canvas id="hold"></canvas>
+        <div class="stats">
+          <div class="label">SCORE</div><div id="score" class="value">0</div>
+          <div class="label">LEVEL</div><div id="level" class="value">1</div>
+          <div class="label">LINES</div><div id="lines" class="value">0</div>
+          <div class="label">BEST</div><div id="best" class="value">0</div>
+        </div>
+      </aside>
+
+      <div id="boardWrap">
+        <canvas id="board"></canvas>
+        <div id="overlay">
+          <div class="ov-inner">
+            <div id="overlayTitle">TETRIS</div>
+            <div id="overlayText"></div>
+            <button id="overlayBtn" type="button" tabindex="-1">PLAY</button>
+            <div id="help">
+              <h4>Keyboard</h4>
+              <p>&larr; &rarr; move &middot; &darr; soft drop &middot; Space hard drop<br>
+                 &uarr; / X rotate &#8635; &middot; Z / Ctrl rotate &#8634;<br>
+                 C / Shift hold &middot; Esc / P pause &middot; Enter start<br>
+                 M music &middot; N sound effects</p>
+              <h4>Xbox controller</h4>
+              <p>D-pad / left stick move &middot; &darr; soft drop &middot; D-pad &uarr; hard drop<br>
+                 A rotate &#8635; &middot; B / X rotate &#8634;<br>
+                 Y / LB / RB hold &middot; Start pause &middot; View music</p>
+              <h4>Touch</h4>
+              <p>Drag to move / soft drop &middot; tap to rotate<br>
+                 Flick down hard drop &middot; flick up hold<br>
+                 or use the on-screen buttons</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <aside class="panel" id="right">
+        <div class="label">NEXT</div>
+        <canvas id="next"></canvas>
+        <div class="sound">
+          <button type="button" tabindex="-1" id="musicBtn" title="Toggle music (M)">&#9835; Music</button>
+          <button type="button" tabindex="-1" id="sfxBtn" title="Toggle sound effects (N)">&#128266; SFX</button>
+        </div>
+        <div id="padStatus"></div>
+      </aside>
+    </div>
+  </main>
+
+  <div id="controls">
+    <div class="cluster" id="ctrlLeft">
+      <button type="button" tabindex="-1" data-action="hardDrop" aria-label="Hard drop">&#10515;</button>
+      <button type="button" tabindex="-1" data-action="left" aria-label="Move left">&#9664;</button>
+      <button type="button" tabindex="-1" data-action="softDrop" aria-label="Soft drop">&#9660;</button>
+      <button type="button" tabindex="-1" data-action="right" aria-label="Move right">&#9654;</button>
+    </div>
+    <div class="cluster" id="ctrlRight">
+      <button type="button" tabindex="-1" data-action="hold" class="small" aria-label="Hold">HOLD</button>
+      <button type="button" tabindex="-1" data-action="pause" class="small" aria-label="Pause">&#10074;&#10074;</button>
+      <button type="button" tabindex="-1" data-action="rotateCCW" aria-label="Rotate counter-clockwise">&#8634;</button>
+      <button type="button" tabindex="-1" data-action="rotateCW" aria-label="Rotate clockwise">&#8635;</button>
+    </div>
+  </div>
+
+  <script src="audio.js"></script>
+  <script src="tetris.js"></script>
+</body>
+</html>
