@@ -28,7 +28,7 @@ Then open `http://<your-computer-ip>:8000` on the device.
 | Hard drop        | Space             | D-pad ↑                | Flick down / ⤓             |
 | Rotate clockwise | ↑ / X / W         | A                      | Tap the board / ↻          |
 | Rotate counter-clockwise | Z / Ctrl  | B / X                  | ↺                          |
-| Hold             | C / Shift         | Y / LB / RB            | Flick up / HOLD            |
+| Hold             | C / Shift         | LB / RB                | Flick up / HOLD            |
 | Pause / resume   | Esc / P           | Start                  | ❚❚                         |
 | Start / restart  | Enter             | Start / A              | PLAY button                |
 | Toggle music     | M                 | View                   | ♫ Music button             |

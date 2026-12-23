@@ -531,7 +531,7 @@
       if (dUp) now.add('hardDrop');
       if (btn(0)) now.add('rotateCW');                 // A
       if (btn(1) || btn(2)) now.add('rotateCCW');      // B / X
-      if (btn(3) || btn(4) || btn(5)) now.add('hold'); // Y / LB / RB
+      if (btn(4) || btn(5)) now.add('hold'); // LB / RB
       if (standard ? btn(9) : (btn(7) || btn(9))) now.add('start'); // Start / Menu
       if (standard ? btn(8) : btn(6)) now.add('toggleMusic');        // Back / View
 
